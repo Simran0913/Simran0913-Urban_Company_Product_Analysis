@@ -1,0 +1,36 @@
+('/', 'PASS')
+('dashboard', 'PASS')
+Compare two problem clusters
+Booking & availability
+Service quality
+Support & refunds
+Provider trust
+App & payment issues
+Pricing & transparency
+Repeat usage & habit
+Category discovery
+Unclassified
+Booking & availability
+Service quality
+Support & refunds
+Provider trust
+App & payment issues
+Pricing & transparency
+Repeat usage & habit
+Category discovery
+Unclassified
+METRIC	BOOKING & AVAILABILITY	SERVICE QUALITY
+Reviews	12,750	10,428
+Share	23.8%	19.5%
+Severity	2.71	2.35
+Resolution evidence	56 unresolved · 8 resolved · 12,686 missing	34 unresolved · 8 resolved · 10,386 missing
+Score	65.49	46.37
+('opportunities', 'PASS')
+('raw-data', 'PASS')
+('how-it-works', 'PASS')
+('trust', 'PASS')
+('playground', 'PASS')
+All seven pages passed Chromium DOM smoke checks with actual API responses.
+['Ask Assistant', 'Dashboard', 'Opportunities', 'Evidence Browser', 'How It Works', 'Trust & Limits', 'Live Test']
+H6 drill-down and filtered CSV passed. 7 barriers, 16 mentions.
+Live Test actor distinction passed

@@ -1,0 +1,19 @@
+{
+  "name": "Urban Company",
+  "subtitle": "Customer Experience Discovery Engine",
+  "goal": "Understand service discovery, booking friction and repeat usage within 90 days.",
+  "questions": ["What are the biggest customer pain points?", "Why do customers not book again?", "What service categories do customers struggle with?", "What workarounds do users try?", "Which problem is the biggest opportunity?", "What prevents customers from trusting providers?", "How does price affect repeat usage?", "What feedback mentions booking cancellations?"],
+  "clusters": [
+    {"name":"Service quality", "keywords":["quality","poor service","incomplete","dirty","damage","cleaning","repair","bad service","workmanship"],"intent":"Receive reliable, high-quality service"},
+    {"name":"Booking & availability", "keywords":["booking","book","slot","available","availability","cancel","reschedule","late","delay","no show","appointment"],"intent":"Book a convenient and reliable appointment"},
+    {"name":"Pricing & transparency", "keywords":["price","pricing","cost","charge","expensive","fee","quote","discount","refund amount"],"intent":"Understand and trust the total price"},
+    {"name":"Provider trust", "keywords":["trust","professional","provider","technician","rude","polite","safe","safety","verified","familiar"],"intent":"Find a trustworthy service professional"},
+    {"name":"Category discovery", "keywords":["discover","awareness","aware","know","category","categories","find","search","service options","other services"],"intent":"Discover relevant home service options"},
+    {"name":"Support & refunds", "keywords":["support","refund","complaint","customer care","help","ticket","response","resolution"],"intent":"Get timely help and resolution"},
+    {"name":"Repeat usage & habit", "keywords":["again","repeat","rebook","regular","habit","local","subscription","recurring","weekend","reminder","return"],"intent":"Make repeat home services convenient"},
+    {"name":"App & payment issues", "keywords":["app","payment","crash","login","error","otp","transaction","charged twice"],"intent":"Complete a booking without technical problems"}
+  ],
+  "categories": ["cleaning","plumbing","electrician","beauty","salon","AC repair","appliance repair","pest control","painting","carpentry"],
+  "workarounds": ["local provider","another app","called support","booked again","rescheduled","manual","cancelled","canceled","did it myself","asked a friend"],
+  "recency_weight": 0.95
+}

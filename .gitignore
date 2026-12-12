@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+.vercel/
+node_modules/
+backend/data/private/
+*.log
+
+# Generated from compressed originals
+backend/data/processed.json
+backend/data/uc_raw.sqlite
+backend/data/*.tmp

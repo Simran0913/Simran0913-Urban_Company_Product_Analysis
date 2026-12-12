@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: urban-company-ai-engine
+    runtime: python
+    plan: free
+    buildCommand: python backend/restore_data.py && pip install -r backend/requirements.txt
+    startCommand: cd backend && python -m uvicorn hosted:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.10
+      - key: ENGINE_PASSWORD
+        generateValue: true
+      - key: ENGINE_USERNAME
+        value: reviewer
